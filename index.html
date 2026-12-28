@@ -169,7 +169,7 @@ W=(n,slug,name,r)=>A(`/work/${slug}`,`sx-tile`,B.jsx(`img`,{src:`assets/img/imag
 S=[[4,L(`Brand & Identity`,`العلامة والهوية`)],[5,L(`Web & Software`,`المواقع والبرمجيات`)],[3,L(`Paid Ads & Growth`,`الإعلانات والنمو`)],[8,L(`Photo & Film`,`التصوير والفيديو`)]],
 wa=`https://wa.me/6285221004440?text=`+encodeURIComponent(L(`Hi Stryx, I'd like: `,`مرحباً ستريكس، أريد: `)+p.map(n=>S[n][1]).join(`, `));
 return h(`div`,`sx`,
-h(`section`,`sx-hero`,h(`div`,``,h(`h1`,``,L(`Brands, websites and ads that sell.`,`علامات ومواقع وإعلانات تبيع.`)),h(`p`,``,L(`One bilingual studio for brand, product and growth. We take you from first brief to launch, in Arabic and English.`,`العلامة والمنتج والنمو. استوديو إبداعي ثنائي اللغة للخليج والعالم.`)),h(`small`,`sx-ask`,L(`What do you need? Tap to start on WhatsApp.`,`ماذا تحتاج؟ اضغط وابدأ على واتساب.`)),h(`div`,`sx-need`,...[[`Brand + website`,`علامة وموقع`],[`Ads`,`إعلانات`],[`Monthly partner`,`شريك شهري`]].map((x,n)=>h(`a`,{key:n,className:n?`sx-btn ghost`:`sx-btn`,href:`https://wa.me/6285221004440?text=`+encodeURIComponent(L(`Hi Stryx, I need: `,`مرحباً ستريكس، أحتاج: `)+L(x[0],x[1])),target:`_blank`,rel:`noreferrer`},L(x[0],x[1])))),h(`ul`,`sx-trust`,h(`li`,``,L(`200+ projects shipped`,`أكثر من 200 مشروع`)),h(`li`,``,L(`Reply within 2 hours`,`نرد خلال ساعتين`)),h(`li`,``,L(`Packages from $1,400`,`الباقات تبدأ من 1,400$`)),h(`li`,``,L(`NDA on request`,`اتفاقية سرية عند الطلب`)))),
+h(`section`,`sx-hero`,h(`div`,``,h(`h1`,``,L(`Brands, websites and ads that sell.`,`علامات ومواقع وإعلانات تبيع.`)),h(`p`,``,L(`One bilingual studio for brand, product and growth. We take you from first brief to launch, in Arabic and English.`,`العلامة والمنتج والنمو. استوديو إبداعي ثنائي اللغة للخليج والعالم.`)),h(`div`,`sx-act`,h(`a`,{className:`sx-btn`,href:`https://wa.me/6285221004440?text=`+encodeURIComponent(L(`Hi Stryx, I have a project.`,`مرحباً ستريكس، عندي مشروع.`)),target:`_blank`,rel:`noreferrer`},L(`Start on WhatsApp`,`ابدأ على واتساب`)),h(`a`,{className:`sx-more`,href:`#/work`},L(`See our work`,`شاهد أعمالنا`))),h(`ul`,`sx-nums`,...[[`200+`,`projects shipped`,`مشروع منجز`],[L(`2h`,`2س`),`reply time`,`مدة الرد`],[`$1,400`,`packages from`,`الباقات تبدأ من`]].map(x=>h(`li`,{key:x[1]},h(`b`,``,h(`bdi`,``,x[0])),h(`span`,``,L(x[1],x[2])))))),
 h(`figure`,``,I(1,``,`Stryx`),h(`figcaption`,``,L(`200+ projects shipped`,`أكثر من 200 مشروع`)))),
 h(`ul`,`sx-stats`,...[[`+300%`,`sales in 45 days · Al Nargis`,`مبيعات خلال ٤٥ يوماً · النرجس`],[`+150%`,`engagement · Arabista`,`تفاعل · Arabista`],[`10`,`booked calls in month one · Rassim`,`مكالمات محجوزة في الشهر الأول · راسم`]].map(x=>h(`li`,``,h(`b`,``,h(`bdi`,``,x[0])),h(`span`,``,L(x[1],x[2]))))),
 h(`section`,``,H(L(`Selected work`,`أعمال مختارة`),L(`Work we’re proud to sign`,`أعمال نفخر بتوقيعها`),`/work`,L(`All work`,`كل الأعمال`)),h(`div`,`sx-g3`,W(4,`al-nargis-beauty`,`Al Nargis Beauty`,L(`+300% sales in 45 days`,`+300% مبيعات في 45 يوماً`)),W(5,`aethos`,`Aethos`,L(`360° brand ecosystem`,`منظومة علامة 360°`)),W(3,`arabista`,`Arabista`,L(`+150% engagement`,`+150% تفاعل`)))),
@@ -518,7 +518,6 @@ $('.sx-card>img,.sx-pack img,.sx-stack img').forEach(i=>{const r=i.getBoundingCl
 new MutationObserver(scan).observe(document.getElementById('root'),{childList:true,subtree:true});scan();requestAnimationFrame(tick)})()</script>
 <style id="phone">
 @media(max-width:899px){
-html body .sx .sx-hero{padding:300px 20px 24px!important;background-size:auto 300px!important;background-position:75% 0!important;background-repeat:no-repeat!important}
 html body #gl{display:none}
 html body .sx .sx-cta{padding:32px 24px 250px!important;background-size:auto 240px!important;background-position:center bottom!important;background-repeat:no-repeat!important}
 html body .sx .sx-g3:not(.wide,.pack)>.sx-card{padding:16px!important;min-height:0!important;align-content:center;align-items:center}
@@ -537,6 +536,25 @@ html.nav-docked body #tt#tt{right:15px!important}
 html[dir=rtl] body #tt#tt{left:23px!important;right:auto!important}
 html.nav-docked[dir=rtl] body #tt#tt{left:15px!important}
 }
+</style>
+<style id="hero3">
+html body .sx section.sx-hero{display:flex!important;flex-direction:column;justify-content:flex-end;min-height:100svh!important;padding:120px max(20px,calc((100% - 1200px)/2)) 28px!important;border-radius:0!important;background-size:cover!important;background-position:72% center!important}
+html[dir=rtl] body .sx section.sx-hero{background-position:28% center!important}
+html body .sx section.sx-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(#0000 28%,#120c08b3 58%,#120c08f2)}
+html body .sx .sx-hero>div{max-width:640px}
+html body .sx .sx-hero :is(h1,p){color:#fff!important;text-shadow:0 2px 20px #0006}
+html body .sx .sx-hero h1{font-size:clamp(2.7rem,12vw,5.6rem)!important;line-height:1.08!important;margin:0 0 14px}
+html body .sx .sx-hero p{font-size:1.05rem!important;line-height:1.55;margin:0 0 22px!important;opacity:.9}
+.sx-act{display:flex;align-items:center;gap:20px;white-space:nowrap}
+.sx-nums b{white-space:nowrap}
+html body .sx .sx-hero .sx-act .sx-btn{min-height:54px;display:inline-flex;align-items:center;padding:0 30px}
+.sx-more{color:#fff;font-weight:700;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid #f76b15}
+.sx-nums{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 0;padding:16px 0;border:1px solid #ffffff38;border-radius:24px;background:#ffffff14;-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6)}
+.sx-nums li{text-align:center;padding:0 6px;color:#fff}
+.sx-nums li+li{border-inline-start:1px solid #ffffff2e}
+.sx-nums b{display:block;font:800 clamp(1.5rem,7vw,2.6rem)/1.1 Syne,sans-serif}
+.sx-nums span{display:block;margin-top:4px;font-size:.78rem;opacity:.75}
+@media(min-width:900px){html body .sx section.sx-hero{padding-bottom:48px!important}html body .sx .sx-hero h1{font-size:clamp(3rem,min(5.6vw,9vh),5.8rem)!important}}
 </style>
 </body>
 </html>
