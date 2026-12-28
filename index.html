@@ -516,5 +516,27 @@ if(txt&&innerWidth>899){txt.style.translate=`${cx*10}px ${scrollY*-.12}px`}}
 $('.sx-tile img,.sx-dark>img').forEach(i=>{const r=i.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>H)return;const k=(r.top+r.height/2-H/2)/(H+r.height);i.style.scale=1.16;i.style.translate=`0 ${-k*r.height*.14}px`});
 $('.sx-card>img,.sx-pack img,.sx-stack img').forEach(i=>{const r=i.getBoundingClientRect();if(r.bottom<0||r.top>H)return;i.style.objectPosition=`50% ${Math.max(0,Math.min(100,(r.top+r.height/2)/H*100))}%`})};
 new MutationObserver(scan).observe(document.getElementById('root'),{childList:true,subtree:true});scan();requestAnimationFrame(tick)})()</script>
+<style id="phone">
+@media(max-width:899px){
+html body .sx .sx-hero{padding:300px 20px 24px!important;background-size:auto 300px!important;background-position:75% 0!important;background-repeat:no-repeat!important}
+html body #gl{display:none}
+html body .sx .sx-cta{padding:32px 24px 250px!important;background-size:auto 240px!important;background-position:center bottom!important;background-repeat:no-repeat!important}
+html body .sx .sx-g3:not(.wide,.pack)>.sx-card{padding:16px!important;min-height:0!important;align-content:center;align-items:center}
+html body .sx .sx-g3:not(.wide,.pack)>.sx-card::before{margin:0!important}
+html body .sx .sx-dark>div{padding-bottom:36px!important}
+html body .sx :is(.sx-g3.wide,.sx-g3.pack,.sx-quotes,section:has(>.sx-g3>a.sx-tile) .sx-g3){margin-inline:-20px!important;padding-inline:20px!important;scroll-padding-inline:20px}
+html body header.sticky{width:calc(100% - 28px)!important}
+html.nav-docked body header.sticky{width:calc(100% - 12px)!important}
+html body header.sticky>*{padding-inline-end:60px!important}
+html body header.sticky>*>a:first-child{padding-inline:2px!important}
+html body header.sticky button{padding-inline:10px!important}
+html body header.sticky button>svg.size-4{display:none}
+html body main h1{line-height:1.15!important}
+html body #tt#tt{position:fixed!important;top:calc(max(12px,env(safe-area-inset-top)) + 9px)!important;bottom:auto!important;right:23px!important;left:auto!important;width:44px!important;height:44px!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important}
+html.nav-docked body #tt#tt{right:15px!important}
+html[dir=rtl] body #tt#tt{left:23px!important;right:auto!important}
+html.nav-docked[dir=rtl] body #tt#tt{left:15px!important}
+}
+</style>
 </body>
 </html>
